@@ -13480,6 +13480,7 @@ h6 {
     font-family: 'Material Icons';
     font-style: normal;
     font-weight: 400;
+    font-display: swap;
     src: url(../assets/02aafe15b98928fdaa38.ttf) format('truetype');
 }
 
